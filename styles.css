@@ -1,6 +1,8 @@
 :root {
   --peach: #E76F51;
   --peach-text: #B14A28;
+  --peach-deep: #B94D2D;
+  --sun-text: #F5DEAB;
   --blue: #264653;
   --sun: #E9C46A;
   --bronze: #D4A373;
@@ -693,7 +695,7 @@ h3 {
 
 .relief-positive span {
   background: rgba(233, 196, 106, 0.22);
-  color: var(--sun);
+  color: var(--sun-text);
 }
 
 .relief-positive h3,
@@ -952,7 +954,7 @@ h3 {
   transform: translate(-50%, -50%);
   border-radius: 999px;
   padding: 8px 14px;
-  background: var(--peach);
+  background: var(--peach-deep);
   color: var(--white);
   font-size: 0.78rem;
   font-weight: 800;
@@ -1620,7 +1622,7 @@ h3 {
 }
 
 .contact-whatsapp span {
-  color: #1a8f47;
+  color: #12602f;
 }
 
 .stories {
@@ -1751,7 +1753,7 @@ h3 {
 
 .story-card-number {
   margin: 0;
-  color: rgba(253, 248, 240, 0.5);
+  color: rgba(253, 248, 240, 0.7);
   font-size: 0.84rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -2023,7 +2025,7 @@ body.story-lock {
   right: 50%;
   margin-left: -50vw;
   margin-right: -50vw;
-  background: var(--peach);
+  background: var(--peach-deep);
   color: #fff;
   padding: 72px 24px 90px;
   border-radius: 32px 32px 0 0;
@@ -2037,7 +2039,7 @@ body.story-lock {
 }
 
 .site-footer h2 {
-  color: var(--blue);
+  color: #fff;
 }
 
 .footer-grid {
@@ -2060,6 +2062,14 @@ body.story-lock {
 
 .footer-contact .button {
   width: fit-content;
+}
+
+.footer-legal {
+  margin: 40px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 0.82rem;
 }
 
 @media (max-width: 720px) {
@@ -2708,7 +2718,7 @@ body.story-lock {
 
 .direction-vision span {
   background: rgba(233, 196, 106, 0.22);
-  color: var(--sun);
+  color: var(--sun-text);
 }
 
 .direction-vision h3,
