@@ -1,5 +1,6 @@
 :root {
   --peach: #E76F51;
+  --peach-text: #B14A28;
   --blue: #264653;
   --sun: #E9C46A;
   --bronze: #D4A373;
@@ -161,7 +162,7 @@ select {
 
 .eyebrow {
   margin: 0 0 14px;
-  color: var(--peach);
+  color: var(--peach-text);
   font-size: 0.76rem;
   font-weight: 850;
   letter-spacing: 0.12em;
@@ -224,7 +225,7 @@ h3 {
 }
 
 .hero-modules span {
-  color: var(--peach);
+  color: var(--peach-text);
   margin: 0 2px;
 }
 
@@ -571,7 +572,7 @@ h3 {
 
 .phone-screen p {
   margin: 0;
-  color: var(--peach);
+  color: var(--peach-text);
   font-size: 0.78rem;
   font-weight: 850;
 }
@@ -817,7 +818,7 @@ h3 {
 }
 
 .chain-final .chain-text strong {
-  color: var(--peach);
+  color: var(--peach-text);
 }
 
 .connections-tagline {
@@ -967,7 +968,7 @@ h3 {
 
 .product-shot figcaption strong {
   flex-shrink: 0;
-  color: var(--peach);
+  color: var(--peach-text);
   font-size: 1.05rem;
 }
 
@@ -1883,7 +1884,7 @@ body.story-lock {
 
 .story-panel-eyebrow {
   margin: 0 0 14px;
-  color: var(--peach);
+  color: var(--peach-text);
   font-size: 0.78rem;
   font-weight: 850;
   text-transform: uppercase;
@@ -1904,7 +1905,7 @@ body.story-lock {
   align-items: baseline;
   gap: 12px;
   margin: 0 0 32px;
-  color: var(--peach);
+  color: var(--peach-text);
   font-size: clamp(2.4rem, 6vw, 3.4rem);
   font-weight: 850;
 }
@@ -1993,7 +1994,7 @@ body.story-lock {
 .faq-question::after {
   content: '+';
   font-size: 1.2rem;
-  color: var(--peach);
+  color: var(--peach-text);
   transition: transform 200ms ease;
 }
 
@@ -2652,7 +2653,7 @@ body.story-lock {
 .founder-name span {
   display: block;
   margin-top: 4px;
-  color: var(--peach);
+  color: var(--peach-text);
   font-weight: 760;
   font-size: 0.82rem;
   text-transform: uppercase;
